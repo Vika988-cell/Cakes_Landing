@@ -1,0 +1,750 @@
+/* Планшеты и небольшие ноутбуки: 1032px */
+@media (max-width: 1032px) {
+	.hero {
+		min-height: 1020px;
+		background-image: linear-gradient(180deg, rgba(8, 17, 48, 0.82) 0%, rgba(8, 17, 48, 0.45) 65%, rgba(8, 17, 48, 0) 100%), url("../img/hero-bg.webp");
+		background-position: 62% top;
+	}
+
+	.hero__container {
+		padding-top: 120px;
+	}
+
+	.header {
+		padding-top: 24px;
+	}
+
+	.header__container {
+		padding-bottom: 20px;
+	}
+
+	.header__contacts {
+		gap: 32px;
+	}
+
+	.hero__content {
+		max-width: 560px;
+	}
+
+	.hero__title {
+		font-size: 40px;
+	}
+
+	.hero__subtitle {
+		font-size: 20px;
+		max-width: 460px;
+	}
+
+	.btn--primary {
+		padding: 24px 40px;
+	}
+
+	.catalog__decor {
+		display: none;
+	}
+
+	.section-title {
+		font-size: 38px;
+	}
+
+	.catalog__title {
+		margin-bottom: 56px;
+	}
+
+	.product-card__body {
+		padding: 32px 24px;
+	}
+
+	.product-card__title {
+		font-size: 20px;
+	}
+
+	.btn--card {
+		padding: 16px 32px;
+		font-size: 16px;
+	}
+
+	.custom-order {
+		min-height: 980px;
+		background-image:
+			linear-gradient(
+				180deg,
+				rgba(8, 17, 48, 0) 0%,
+				rgba(8, 17, 48, 0) 22%,
+				rgba(8, 17, 48, 0.72) 38%,
+				rgba(8, 17, 48, 0.72) 66%,
+				rgba(8, 17, 48, 0) 82%,
+				rgba(8, 17, 48, 0) 100%
+			),
+			url("../img/phone-bg.webp");
+		background-position: 35% center;
+		background-size: cover;
+	}
+
+	.custom-order__container {
+		justify-content: center;
+		text-align: center;
+		padding-top: 290px;
+		padding-bottom: 240px;
+	}
+
+	.custom-order__content {
+		max-width: 540px;
+	}
+
+	.custom-order__title {
+		font-size: 38px;
+	}
+
+	.custom-order__subtitle {
+		font-size: 18px;
+	}
+
+	.about__container {
+		gap: 24px;
+	}
+
+	.about__title {
+		font-size: 38px;
+	}
+
+	.about__list {
+		margin-top: 28px;
+		margin-bottom: 36px;
+		gap: 20px;
+	}
+
+	.about__item {
+		font-size: 16px;
+	}
+
+	.about__media {
+		max-width: 440px;
+	}
+
+	.baker-badge {
+		left: -10px;
+		bottom: 70px;
+	}
+
+	.baker-badge__name {
+		padding: 12px 20px;
+	}
+
+	.baker-badge__name span {
+		font-size: 20px;
+	}
+
+	.baker-badge__role {
+		padding: 10px 20px;
+	}
+
+	.baker-badge__role span {
+		font-size: 14px;
+	}
+
+	.reviews {
+		padding-top: 180px;
+		padding-bottom: 180px;
+	}
+
+	.reviews__title {
+		margin-bottom: 56px;
+	}
+
+	.reviews__berry {
+		width: 110px;
+		height: 112px;
+		top: -36px;
+		right: 0;
+	}
+
+	.reviews__track {
+		gap: 30px;
+	}
+
+	.review-card {
+		min-height: auto;
+		padding: 48px 56px;
+		gap: 36px;
+		transform: scale(1);
+	}
+
+	.review-card__title {
+		font-size: 24px;
+	}
+
+	.review-card__author {
+		width: 280px;
+	}
+
+	.review-card__avatar-wrap {
+		width: 280px;
+		height: 280px;
+		margin-bottom: 20px;
+	}
+
+	.reviews__controls {
+		margin-top: 48px;
+	}
+
+	.gallery__header {
+		margin-bottom: 56px;
+	}
+
+	.gallery__subtitle {
+		font-size: 20px;
+	}
+
+	.gallery__item {
+		height: 300px;
+	}
+
+	.footer-section {
+		padding-top: 210px;
+		padding-bottom: 60px;
+	}
+
+	.cta-box {
+		padding: 56px 48px;
+	}
+
+	.cta-box__title {
+		font-size: 30px;
+	}
+
+	.cta-box__subtitle {
+		font-size: 18px;
+	}
+
+	.cta-form__field,
+	.cta-form__submit {
+		width: 100%;
+		max-width: 340px;
+		height: 76px;
+	}
+
+	.cta-box__decor--leaf-top {
+		width: 80px;
+		top: -32px;
+		left: -24px;
+	}
+
+	.cta-box__decor--berry-top {
+		width: 110px;
+		top: -64px;
+		right: -20px;
+	}
+
+	.cta-box__decor--berry-bottom {
+		width: 115px;
+		bottom: -45px;
+		left: -30px;
+	}
+
+	.cta-box__decor--leaf-bottom {
+		width: 105px;
+		bottom: -50px;
+		right: -24px;
+	}
+}
+
+/* Планшеты и мобильные (включаем бургер-меню): 768px */
+@media (max-width: 768px) {
+	.hero {
+		min-height: 860px;
+		background-image: linear-gradient(180deg, rgba(8, 17, 48, 0.82) 0%, rgba(8, 17, 48, 0.45) 65%, rgba(8, 17, 48, 0) 100%), url("../img/hero-bg.webp");
+		background-position: 68% bottom;
+	}
+
+	.header__contacts {
+		display: none;
+	}
+
+	.burger {
+		display: flex;
+	}
+
+	.hero__container {
+		padding-top: 80px;
+	}
+
+	.hero__content {
+		max-width: 100%;
+	}
+
+	.hero__title {
+		font-size: 34px;
+		margin-top: 18px;
+	}
+
+	.hero__subtitle {
+		font-size: 18px;
+		margin-top: 18px;
+	}
+
+	.hero__actions {
+		margin-top: 32px;
+	}
+
+	.btn--primary {
+		padding: 20px 34px;
+		font-size: 16px;
+	}
+
+	.section-title {
+		font-size: 32px;
+	}
+
+	.catalog__title {
+		margin-bottom: 40px;
+	}
+
+	.catalog__grid {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 16px;
+	}
+
+	.product-card__img-wrap {
+		height: 210px;
+	}
+
+	.product-card__body {
+		padding: 24px 20px;
+	}
+
+	.custom-order {
+		min-height: 820px;
+		background-position: 28% center;
+	}
+
+	.custom-order__container {
+		padding-top: 230px;
+		padding-bottom: 190px;
+	}
+
+	.custom-order__content {
+		max-width: 100%;
+	}
+
+	.custom-order__title {
+		font-size: 32px;
+	}
+
+	.custom-order__subtitle {
+		font-size: 17px;
+		margin-bottom: 32px;
+	}
+
+	.about__container {
+		flex-direction: column-reverse;
+		text-align: center;
+		gap: 36px;
+	}
+
+	.about__content {
+		max-width: 100%;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.about__title {
+		font-size: 32px;
+	}
+
+	.about__list {
+		text-align: left;
+		margin-top: 24px;
+		margin-bottom: 32px;
+	}
+
+	.about__media {
+		max-width: 380px;
+	}
+
+	.baker-badge {
+		left: 50%;
+		transform: translateX(-50%);
+		bottom: 24px;
+	}
+
+	.reviews {
+		padding-top: 210px;
+		padding-bottom: 180px;
+	}
+
+	.reviews__title {
+		margin-bottom: 40px;
+	}
+
+	.reviews__berry {
+		display: none;
+	}
+
+	.reviews__track {
+		gap: 20px;
+	}
+
+	.review-card {
+		flex-direction: column-reverse;
+		padding: 36px 28px;
+		gap: 24px;
+		text-align: center;
+	}
+
+	.review-card__content {
+		max-width: 100%;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.review-card__quote {
+		width: 32px;
+		height: 32px;
+		margin-bottom: 16px;
+	}
+
+	.review-card__title {
+		font-size: 22px;
+		margin-bottom: 16px;
+	}
+
+	.review-card__text {
+		max-width: 100%;
+		font-size: 14px;
+	}
+
+	.review-card__author {
+		width: 100%;
+	}
+
+	.review-card__avatar-wrap {
+		width: 180px;
+		height: 180px;
+		margin-bottom: 16px;
+	}
+
+	.reviews__controls {
+		margin-top: 36px;
+	}
+
+	.reviews__arrow {
+		width: 56px;
+		height: 56px;
+	}
+
+	.gallery__header {
+		margin-bottom: 40px;
+	}
+
+	.gallery__subtitle {
+		font-size: 18px;
+	}
+
+	.gallery__grid {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 8px;
+	}
+
+	.gallery__item {
+		height: 240px;
+	}
+
+	.gallery__item:last-child {
+		grid-column: 1 / -1;
+		height: 260px;
+	}
+
+	.lightbox__arrow {
+		width: 44px;
+		height: 44px;
+		font-size: 18px;
+	}
+
+	.lightbox__arrow--prev {
+		left: 12px;
+	}
+
+	.lightbox__arrow--next {
+		right: 12px;
+	}
+
+	.footer-section {
+		padding-top: 170px;
+		padding-bottom: 48px;
+	}
+
+	.cta-box {
+		padding: 40px 28px;
+	}
+
+	.cta-box__decor {
+		display: none;
+	}
+
+	.cta-box__title {
+		font-size: 26px;
+	}
+
+	.cta-box__subtitle {
+		font-size: 16px;
+	}
+
+	.cta-form {
+		margin-top: 28px;
+	}
+
+	.cta-form__row {
+		flex-direction: column;
+		gap: 14px;
+	}
+
+	.cta-form__field,
+	.cta-form__submit {
+		max-width: 100%;
+		height: 68px;
+	}
+
+	.cta-form__submit {
+		padding: 20px 32px;
+		font-size: 16px;
+	}
+
+	.footer-bottom {
+		margin-top: 48px;
+	}
+
+	.footer-bottom__links {
+		gap: 16px 28px;
+	}
+}
+
+/* Смартфоны: 480px */
+@media (max-width: 480px) {
+	.hero {
+		min-height: 760px;
+		background-position: 72% bottom;
+	}
+
+	.header {
+		padding-top: 16px;
+	}
+
+	.header__container {
+		min-height: 60px;
+		padding-bottom: 16px;
+	}
+
+	.logo {
+		font-size: 18px;
+	}
+
+	.hero__container {
+		padding-top: 48px;
+	}
+
+	.badge {
+		padding: 8px 14px;
+		font-size: 10px;
+	}
+
+	.hero__title {
+		font-size: 26px;
+		line-height: 130%;
+	}
+
+	.hero__subtitle {
+		font-size: 16px;
+	}
+
+	.hero__actions {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 14px;
+		margin-top: 28px;
+	}
+
+	.btn--primary {
+		width: 100%;
+		padding: 18px 24px;
+	}
+
+	.hero__note {
+		text-align: center;
+		font-size: 14px;
+	}
+
+	.hero__note br {
+		display: none;
+	}
+
+	.section-title {
+		font-size: 26px;
+	}
+
+	.catalog__title {
+		margin-bottom: 32px;
+	}
+
+	.catalog__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.product-card__img-wrap {
+		height: 230px;
+	}
+
+	.btn--card {
+		width: 100%;
+	}
+
+	.modal__dialog {
+		padding: 28px 20px;
+	}
+
+	.modal__title {
+		font-size: 22px;
+	}
+
+	.cart-fab {
+		right: 16px;
+		bottom: 16px;
+		padding: 12px 18px;
+	}
+
+	.custom-order {
+		min-height: 700px;
+		background-position: 24% center;
+	}
+
+	.custom-order__container {
+		padding-top: 180px;
+		padding-bottom: 150px;
+	}
+
+	.custom-order__title {
+		font-size: 26px;
+	}
+
+	.custom-order__subtitle {
+		font-size: 15px;
+		margin-top: 16px;
+		margin-bottom: 24px;
+	}
+
+	.about__title {
+		font-size: 26px;
+	}
+
+	.about__item {
+		font-size: 15px;
+	}
+
+	.about__media {
+		max-width: 300px;
+	}
+
+	.baker-badge__name {
+		padding: 10px 16px;
+	}
+
+	.baker-badge__name span {
+		font-size: 17px;
+	}
+
+	.baker-badge__role {
+		padding: 8px 16px;
+	}
+
+	.baker-badge__role span {
+		font-size: 12px;
+	}
+
+	.reviews {
+		padding-top: 190px;
+		padding-bottom: 150px;
+	}
+
+	.review-card {
+		padding: 28px 20px;
+	}
+
+	.review-card__title {
+		font-size: 19px;
+	}
+
+	.review-card__avatar-wrap {
+		width: 150px;
+		height: 150px;
+	}
+
+	.review-card__name {
+		font-size: 18px;
+	}
+
+	.review-card__city {
+		font-size: 14px;
+	}
+
+	.gallery__header {
+		margin-bottom: 32px;
+	}
+
+	.gallery__subtitle {
+		font-size: 16px;
+	}
+
+	.gallery__grid {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 6px;
+	}
+
+	.gallery__item {
+		height: 175px;
+	}
+
+	.gallery__item:last-child {
+		height: 200px;
+	}
+
+	.footer-section {
+		padding-top: 130px;
+		padding-bottom: 40px;
+	}
+
+	.cta-box {
+		padding: 32px 20px;
+	}
+
+	.cta-box__title {
+		font-size: 22px;
+	}
+
+	.cta-box__subtitle {
+		font-size: 15px;
+	}
+
+	.cta-form__field,
+	.cta-form__submit {
+		height: 60px;
+	}
+
+	.cta-form__field {
+		padding: 12px 18px;
+	}
+
+	.cta-form__agree {
+		align-items: flex-start;
+	}
+
+	.cta-form__checkmark {
+		margin-top: 2px;
+	}
+
+	.footer-bottom__links {
+		flex-direction: column;
+		gap: 12px;
+	}
+}
